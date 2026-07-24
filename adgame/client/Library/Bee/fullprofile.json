@@ -1,0 +1,762 @@
+{
+
+"Instructions Readme": "1) Open Chrome or Edge, 2) go to chrome://tracing, 3) click Load, 4) navigate to this file.",
+"processInfo": {
+    
+},
+
+"traceEvents":[
+{ "pid": 91656, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "BeeDriver" } },
+{ "pid": 91656, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-2" } },
+{ "pid": 91656, "tid": 14, "ph": "M", "name": "thread_name", "args": { "name": "Thread Pool Worker" } },
+{ "pid": 91656, "tid": 14, "ts": 1784791079745720, "dur": 500, "ph": "X", "name": "ChromeTraceHeader", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079755621, "dur": 1092, "ph": "X", "name": "Thread Pool Worker", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075914302, "dur": 4595, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075918897, "dur": 3794132, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075918906, "dur": 31, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075918954, "dur": 1, "ph": "X", "name": "ProcessMessages 4", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075918956, "dur": 1488, "ph": "X", "name": "ReadAsync 4", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075920456, "dur": 231, "ph": "X", "name": "ProcessMessages 52", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075920689, "dur": 26, "ph": "X", "name": "ReadAsync 52", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075920720, "dur": 292, "ph": "X", "name": "ProcessMessages 5659", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921015, "dur": 25, "ph": "X", "name": "ReadAsync 5659", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921045, "dur": 6, "ph": "X", "name": "ProcessMessages 8189", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921052, "dur": 22, "ph": "X", "name": "ReadAsync 8189", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921076, "dur": 1, "ph": "X", "name": "ProcessMessages 1017", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921078, "dur": 19, "ph": "X", "name": "ReadAsync 1017", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921100, "dur": 16, "ph": "X", "name": "ReadAsync 802", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921120, "dur": 24, "ph": "X", "name": "ReadAsync 610", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921146, "dur": 1, "ph": "X", "name": "ProcessMessages 677", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921148, "dur": 21, "ph": "X", "name": "ReadAsync 677", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921170, "dur": 1, "ph": "X", "name": "ProcessMessages 715", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921172, "dur": 17, "ph": "X", "name": "ReadAsync 715", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921192, "dur": 18, "ph": "X", "name": "ReadAsync 755", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921216, "dur": 22, "ph": "X", "name": "ReadAsync 714", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921240, "dur": 20, "ph": "X", "name": "ReadAsync 930", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921261, "dur": 1, "ph": "X", "name": "ProcessMessages 681", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921263, "dur": 18, "ph": "X", "name": "ReadAsync 681", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921284, "dur": 25, "ph": "X", "name": "ReadAsync 694", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921311, "dur": 1, "ph": "X", "name": "ProcessMessages 973", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075921312, "dur": 687, "ph": "X", "name": "ReadAsync 973", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922002, "dur": 6, "ph": "X", "name": "ProcessMessages 8153", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922008, "dur": 40, "ph": "X", "name": "ReadAsync 8153", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922050, "dur": 1, "ph": "X", "name": "ProcessMessages 1207", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922052, "dur": 43, "ph": "X", "name": "ReadAsync 1207", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922097, "dur": 1, "ph": "X", "name": "ProcessMessages 499", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075922099, "dur": 1776, "ph": "X", "name": "ReadAsync 499", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075923882, "dur": 474, "ph": "X", "name": "ProcessMessages 60", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924359, "dur": 25, "ph": "X", "name": "ReadAsync 60", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924387, "dur": 1, "ph": "X", "name": "ProcessMessages 40", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924389, "dur": 207, "ph": "X", "name": "ReadAsync 40", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924598, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924600, "dur": 110, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924714, "dur": 29, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791075924746, "dur": 176155, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076100917, "dur": 1272, "ph": "X", "name": "ProcessMessages 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076102194, "dur": 174, "ph": "X", "name": "ReadAsync 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076102375, "dur": 91, "ph": "X", "name": "ProcessMessages 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076102469, "dur": 1590, "ph": "X", "name": "ReadAsync 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104067, "dur": 288, "ph": "X", "name": "ProcessMessages 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104385, "dur": 155, "ph": "X", "name": "ReadAsync 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104542, "dur": 1, "ph": "X", "name": "ProcessMessages 56", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104545, "dur": 70, "ph": "X", "name": "ReadAsync 56", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104619, "dur": 105, "ph": "X", "name": "ProcessMessages 903", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104727, "dur": 156, "ph": "X", "name": "ReadAsync 903", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104926, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076104927, "dur": 873, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076105808, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076105813, "dur": 11086, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076116914, "dur": 39, "ph": "X", "name": "ProcessMessages 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076116956, "dur": 534, "ph": "X", "name": "ReadAsync 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076117495, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076117499, "dur": 5242, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076122752, "dur": 127, "ph": "X", "name": "ProcessMessages 938", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076122882, "dur": 141, "ph": "X", "name": "ReadAsync 938", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076123027, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076123030, "dur": 1179, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076124217, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076124224, "dur": 127743, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076251976, "dur": 37, "ph": "X", "name": "ProcessMessages 460", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076252016, "dur": 319, "ph": "X", "name": "ReadAsync 460", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076252340, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076252345, "dur": 1261, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076253616, "dur": 45, "ph": "X", "name": "ProcessMessages 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076253663, "dur": 115, "ph": "X", "name": "ReadAsync 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076253782, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076253786, "dur": 2182, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076256232, "dur": 27, "ph": "X", "name": "ProcessMessages 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076256261, "dur": 151, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076256418, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076256420, "dur": 3678, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076260107, "dur": 28, "ph": "X", "name": "ProcessMessages 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076260138, "dur": 370, "ph": "X", "name": "ReadAsync 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076260512, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076260515, "dur": 17629, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076278152, "dur": 20, "ph": "X", "name": "ProcessMessages 486", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076278173, "dur": 204, "ph": "X", "name": "ReadAsync 486", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076278384, "dur": 25, "ph": "X", "name": "ProcessMessages 518", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076278411, "dur": 2487, "ph": "X", "name": "ReadAsync 518", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076280909, "dur": 6, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076280918, "dur": 10553, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076291477, "dur": 27, "ph": "X", "name": "ProcessMessages 998", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076291507, "dur": 2519, "ph": "X", "name": "ReadAsync 998", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076294036, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076294043, "dur": 110340, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076404394, "dur": 45, "ph": "X", "name": "ProcessMessages 526", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076404442, "dur": 8035, "ph": "X", "name": "ReadAsync 526", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076412489, "dur": 60, "ph": "X", "name": "ProcessMessages 508", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076412552, "dur": 173, "ph": "X", "name": "ReadAsync 508", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076412729, "dur": 14, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076412746, "dur": 3063, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076415819, "dur": 6, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076415827, "dur": 13020, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076428855, "dur": 28, "ph": "X", "name": "ProcessMessages 494", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076428885, "dur": 1460, "ph": "X", "name": "ReadAsync 494", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076430349, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076430353, "dur": 7673, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076438037, "dur": 33, "ph": "X", "name": "ProcessMessages 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076438072, "dur": 12256, "ph": "X", "name": "ReadAsync 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076450343, "dur": 39, "ph": "X", "name": "ProcessMessages 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076450385, "dur": 1710, "ph": "X", "name": "ReadAsync 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076452105, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076452113, "dur": 14368, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076466488, "dur": 18, "ph": "X", "name": "ProcessMessages 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076466508, "dur": 575, "ph": "X", "name": "ReadAsync 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076467086, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076467089, "dur": 36416, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076503514, "dur": 39, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076503555, "dur": 188, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076503746, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076503750, "dur": 74556, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076578319, "dur": 34, "ph": "X", "name": "ProcessMessages 468", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076578355, "dur": 991, "ph": "X", "name": "ReadAsync 468", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076579352, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076579357, "dur": 3927, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076583295, "dur": 62, "ph": "X", "name": "ProcessMessages 960", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076583360, "dur": 1882, "ph": "X", "name": "ReadAsync 960", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076585251, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076585258, "dur": 8164, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076593433, "dur": 31, "ph": "X", "name": "ProcessMessages 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076593466, "dur": 1107, "ph": "X", "name": "ReadAsync 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076594580, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076594583, "dur": 6395, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076600986, "dur": 26, "ph": "X", "name": "ProcessMessages 970", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076601013, "dur": 130, "ph": "X", "name": "ReadAsync 970", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076601146, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076601148, "dur": 7046, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076608220, "dur": 31, "ph": "X", "name": "ProcessMessages 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076608253, "dur": 1885, "ph": "X", "name": "ReadAsync 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076610150, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076610157, "dur": 48868, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076659036, "dur": 41, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076659081, "dur": 3841, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076662928, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076662932, "dur": 85442, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748385, "dur": 35, "ph": "X", "name": "ProcessMessages 548", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748423, "dur": 59, "ph": "X", "name": "ReadAsync 548", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748486, "dur": 47, "ph": "X", "name": "ProcessMessages 460", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748538, "dur": 412, "ph": "X", "name": "ReadAsync 460", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748952, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076748955, "dur": 553, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076749513, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076749521, "dur": 2357, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076751884, "dur": 289, "ph": "X", "name": "ProcessMessages 948", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076752445, "dur": 109, "ph": "X", "name": "ReadAsync 948", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076752560, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076752566, "dur": 566, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076753137, "dur": 32, "ph": "X", "name": "ProcessMessages 500", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076753172, "dur": 1128, "ph": "X", "name": "ReadAsync 500", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076754306, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076754312, "dur": 11177, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076765509, "dur": 48, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076765560, "dur": 6997, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076772567, "dur": 32, "ph": "X", "name": "ProcessMessages 504", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076772602, "dur": 311, "ph": "X", "name": "ReadAsync 504", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076772917, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076772920, "dur": 53484, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076826412, "dur": 27, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076826441, "dur": 284, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076826731, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076826737, "dur": 69246, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076895993, "dur": 44, "ph": "X", "name": "ProcessMessages 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076896040, "dur": 1955, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076898001, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076898006, "dur": 816, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076898833, "dur": 27, "ph": "X", "name": "ProcessMessages 468", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076898871, "dur": 1149, "ph": "X", "name": "ReadAsync 468", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076900027, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076900032, "dur": 13739, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076913778, "dur": 21, "ph": "X", "name": "ProcessMessages 514", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076913801, "dur": 1624, "ph": "X", "name": "ReadAsync 514", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076915430, "dur": 13, "ph": "X", "name": "ProcessMessages 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076915444, "dur": 641, "ph": "X", "name": "ReadAsync 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076916105, "dur": 22, "ph": "X", "name": "ProcessMessages 492", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076916130, "dur": 2368, "ph": "X", "name": "ReadAsync 492", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076918505, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076918511, "dur": 25623, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076944145, "dur": 33, "ph": "X", "name": "ProcessMessages 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076944180, "dur": 25156, "ph": "X", "name": "ReadAsync 498", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076969347, "dur": 28, "ph": "X", "name": "ProcessMessages 462", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076969377, "dur": 536, "ph": "X", "name": "ReadAsync 462", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076969918, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076969923, "dur": 25784, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076995718, "dur": 29, "ph": "X", "name": "ProcessMessages 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076995750, "dur": 320, "ph": "X", "name": "ReadAsync 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076996074, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791076996077, "dur": 56472, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077052559, "dur": 27, "ph": "X", "name": "ProcessMessages 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077052588, "dur": 1054, "ph": "X", "name": "ReadAsync 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077053649, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077053657, "dur": 27870, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077081538, "dur": 28, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077081569, "dur": 393, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077081966, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077081971, "dur": 5193, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077087174, "dur": 30, "ph": "X", "name": "ProcessMessages 476", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077087215, "dur": 371, "ph": "X", "name": "ReadAsync 476", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077087590, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077087595, "dur": 507, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077088108, "dur": 22, "ph": "X", "name": "ProcessMessages 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077088132, "dur": 1523, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077089665, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077089672, "dur": 5432, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077095116, "dur": 30, "ph": "X", "name": "ProcessMessages 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077095149, "dur": 363, "ph": "X", "name": "ReadAsync 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077095517, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077095522, "dur": 6560, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077102110, "dur": 54, "ph": "X", "name": "ProcessMessages 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077102167, "dur": 83, "ph": "X", "name": "ReadAsync 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077102254, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077102259, "dur": 29305, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077131575, "dur": 32, "ph": "X", "name": "ProcessMessages 462", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077131610, "dur": 3146, "ph": "X", "name": "ReadAsync 462", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077134767, "dur": 38, "ph": "X", "name": "ProcessMessages 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077134807, "dur": 660, "ph": "X", "name": "ReadAsync 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077135472, "dur": 2, "ph": "X", "name": "ProcessMessages 40", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077135475, "dur": 107490, "ph": "X", "name": "ReadAsync 40", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077242977, "dur": 32, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077243011, "dur": 261, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077245550, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077245557, "dur": 1229, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077246795, "dur": 28, "ph": "X", "name": "ProcessMessages 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077246825, "dur": 453, "ph": "X", "name": "ReadAsync 482", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077247284, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077247289, "dur": 2083, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077249382, "dur": 41, "ph": "X", "name": "ProcessMessages 486", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077249426, "dur": 370, "ph": "X", "name": "ReadAsync 486", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077249801, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077249805, "dur": 2029, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077251841, "dur": 25, "ph": "X", "name": "ProcessMessages 440", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077251868, "dur": 538, "ph": "X", "name": "ReadAsync 440", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077252412, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077252418, "dur": 6471, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077258901, "dur": 43, "ph": "X", "name": "ProcessMessages 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077258947, "dur": 249, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077259200, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077259204, "dur": 10742, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077269959, "dur": 35, "ph": "X", "name": "ProcessMessages 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077269996, "dur": 79, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077270079, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077270084, "dur": 57477, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077327567, "dur": 23, "ph": "X", "name": "ProcessMessages 978", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077327592, "dur": 81028, "ph": "X", "name": "ReadAsync 978", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077408631, "dur": 61, "ph": "X", "name": "ProcessMessages 1000", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077408695, "dur": 4009, "ph": "X", "name": "ReadAsync 1000", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077412715, "dur": 29, "ph": "X", "name": "ProcessMessages 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077412762, "dur": 904, "ph": "X", "name": "ReadAsync 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077413673, "dur": 25, "ph": "X", "name": "ProcessMessages 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077413700, "dur": 1007, "ph": "X", "name": "ReadAsync 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077414713, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077414716, "dur": 2705, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077417433, "dur": 37, "ph": "X", "name": "ProcessMessages 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077417472, "dur": 1915, "ph": "X", "name": "ReadAsync 464", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077419397, "dur": 53, "ph": "X", "name": "ProcessMessages 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077419455, "dur": 2630, "ph": "X", "name": "ReadAsync 484", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077422096, "dur": 7, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077422105, "dur": 63371, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077485482, "dur": 17, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077485501, "dur": 981, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077486484, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077486487, "dur": 9738, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077496235, "dur": 29, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077496266, "dur": 2166, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077498441, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077498460, "dur": 61630, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077560097, "dur": 20, "ph": "X", "name": "ProcessMessages 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077560118, "dur": 194, "ph": "X", "name": "ReadAsync 458", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077560320, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077560327, "dur": 1488, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077561827, "dur": 55, "ph": "X", "name": "ProcessMessages 488", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077561886, "dur": 2445, "ph": "X", "name": "ReadAsync 488", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077564340, "dur": 10, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077564352, "dur": 808, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077565166, "dur": 25, "ph": "X", "name": "ProcessMessages 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077565193, "dur": 3457, "ph": "X", "name": "ReadAsync 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077568661, "dur": 6, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077568670, "dur": 13926, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077582611, "dur": 35, "ph": "X", "name": "ProcessMessages 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077582649, "dur": 1411, "ph": "X", "name": "ReadAsync 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077584065, "dur": 31, "ph": "X", "name": "ProcessMessages 492", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077584103, "dur": 1298, "ph": "X", "name": "ReadAsync 492", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077585408, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077585413, "dur": 20782, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077606206, "dur": 29, "ph": "X", "name": "ProcessMessages 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077606238, "dur": 2187, "ph": "X", "name": "ReadAsync 474", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077608435, "dur": 4, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077608441, "dur": 34243, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077642694, "dur": 29, "ph": "X", "name": "ProcessMessages 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077642732, "dur": 1938, "ph": "X", "name": "ReadAsync 490", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077644679, "dur": 5, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077644687, "dur": 18158, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077662851, "dur": 37, "ph": "X", "name": "ProcessMessages 708", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077662890, "dur": 559, "ph": "X", "name": "ReadAsync 708", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077663456, "dur": 48, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077663507, "dur": 50643, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077714161, "dur": 44, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077714208, "dur": 3368, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077717586, "dur": 38, "ph": "X", "name": "ProcessMessages 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077717626, "dur": 5655, "ph": "X", "name": "ReadAsync 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077723291, "dur": 27, "ph": "X", "name": "ProcessMessages 476", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077723320, "dur": 13322, "ph": "X", "name": "ReadAsync 476", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077736649, "dur": 16, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077736666, "dur": 4104, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077740776, "dur": 13, "ph": "X", "name": "ProcessMessages 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077740791, "dur": 13187, "ph": "X", "name": "ReadAsync 478", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077753983, "dur": 21, "ph": "X", "name": "ProcessMessages 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077754005, "dur": 25324, "ph": "X", "name": "ReadAsync 472", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077779333, "dur": 12, "ph": "X", "name": "ProcessMessages 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077779346, "dur": 232, "ph": "X", "name": "ReadAsync 480", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077779580, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077779582, "dur": 70218, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077849807, "dur": 14, "ph": "X", "name": "ProcessMessages 394", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077849823, "dur": 23639, "ph": "X", "name": "ReadAsync 394", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077873465, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791077873469, "dur": 1834065, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791079707555, "dur": 55, "ph": "X", "name": "ProcessMessages 1802", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791079707614, "dur": 2317, "ph": "X", "name": "ReadAsync 1802", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791079709941, "dur": 5, "ph": "X", "name": "ProcessMessages 25", "args": {} },
+{ "pid": 91656, "tid": 21474836480, "ts": 1784791079709950, "dur": 3075, "ph": "X", "name": "ReadAsync 25", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079756719, "dur": 810, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 91656, "tid": 17179869184, "ph": "M", "name": "thread_name", "args": { "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync" } },
+{ "pid": 91656, "tid": 17179869184, "ts": 1784791075914247, "dur": 13, "ph": "X", "name": "await writeBuildProgramInputDataTask", "args": {} },
+{ "pid": 91656, "tid": 17179869184, "ts": 1784791075914261, "dur": 4427, "ph": "X", "name": "WritePipe.WaitConnectionAsync", "args": {} },
+{ "pid": 91656, "tid": 17179869184, "ts": 1784791075918689, "dur": 59, "ph": "X", "name": "WriteDagReadyMessage", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079757532, "dur": 8, "ph": "X", "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync", "args": {} },
+{ "pid": 91656, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 91656, "tid": 1, "ts": 1784791075488750, "dur": 8869, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 91656, "tid": 1, "ts": 1784791075497623, "dur": 48507, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 91656, "tid": 1, "ts": 1784791075546136, "dur": 5046, "ph": "X", "name": "WriteJson", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079757552, "dur": 7, "ph": "X", "name": "", "args": {} },
+{ "pid": 91656, "tid": 12884901888, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 91656, "tid": 12884901888, "ts": 1784791075485739, "dur": 8350, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 91656, "tid": 12884901888, "ts": 1784791075494091, "dur": 5646, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 91656, "tid": 12884901888, "ts": 1784791075494639, "dur": 3364, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 91656, "tid": 12884901888, "ts": 1784791075498008, "dur": 911, "ph": "X", "name": "ProcessMessages 29", "args": {} },
+{ "pid": 91656, "tid": 12884901888, "ts": 1784791075498921, "dur": 802, "ph": "X", "name": "ReadAsync 29", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079757561, "dur": 17, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 91656, "tid": 8589934592, "ph": "M", "name": "thread_name", "args": { "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync" } },
+{ "pid": 91656, "tid": 8589934592, "ts": 1784791075483879, "dur": 67401, "ph": "X", "name": "await writeBuildProgramInputDataTask", "args": {} },
+{ "pid": 91656, "tid": 8589934592, "ts": 1784791075551282, "dur": 4, "ph": "X", "name": "WritePipe.WaitConnectionAsync", "args": {} },
+{ "pid": 91656, "tid": 8589934592, "ts": 1784791075551287, "dur": 9737, "ph": "X", "name": "WriteDagReadyMessage", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079757581, "dur": 11, "ph": "X", "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ph": "M", "name": "thread_name", "args": { "name": "BuildAsync" } },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791075403835, "dur": 157841, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791075466743, "dur": 12784, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791075561801, "dur": 348981, "ph": "X", "name": "await ExecuteBuildProgram", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791075910929, "dur": 3802762, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791075911096, "dur": 3019, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791079736637, "dur": 7537, "ph": "X", "name": "await WaitForAndApplyScriptUpdaters", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791079739543, "dur": 3370, "ph": "X", "name": "await ScriptUpdaters", "args": {} },
+{ "pid": 91656, "tid": 4294967296, "ts": 1784791079744179, "dur": 14, "ph": "X", "name": "await taskToReadBuildProgramOutput", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079757594, "dur": 17, "ph": "X", "name": "BuildAsync", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1784791075918726, "dur":1774, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791075920537, "dur":73, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791075921074, "dur":77, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InfinityModule.dll_9511336C21BE681C.mvfrm" }}
+,{ "pid":12345, "tid":0, "ts":1784791075921681, "dur":429, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)" }}
+,{ "pid":12345, "tid":0, "ts":1784791075920614, "dur":1565, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791075922179, "dur":3786962, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791079709171, "dur":60, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791079709702, "dur":101, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1784791079709830, "dur":957, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1784791075920569, "dur":1615, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791075922186, "dur":196, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791075922385, "dur":1210, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791075923600, "dur":198, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Tools/ScriptUpdater/ApiUpdater.MovedFromExtractor.exe" }}
+,{ "pid":12345, "tid":1, "ts":1784791075922382, "dur":1417, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_3EDF3171FA10E560.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791075923982, "dur":192814, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_3EDF3171FA10E560.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076116867, "dur":378, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076116853, "dur":395, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_7EC7EF9C00D01D7F.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076117263, "dur":161146, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_7EC7EF9C00D01D7F.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076278426, "dur":259, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076278421, "dur":265, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_25B28380EF5C0A30.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076278693, "dur":149668, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_25B28380EF5C0A30.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076428397, "dur":1309, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076428388, "dur":1321, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_4B15BA3C50C73D4F.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076429746, "dur":163592, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_4B15BA3C50C73D4F.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076593406, "dur":427, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076593362, "dur":474, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_AEBFDEA06C6FC465.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076593850, "dur":171180, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_AEBFDEA06C6FC465.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076765076, "dur":7325, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076765067, "dur":7393, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.CoreModule.dll_DED70A28224398E8.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076969124, "dur":67, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791076772475, "dur":196730, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.CoreModule.dll_DED70A28224398E8.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076969309, "dur":441, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791076969300, "dur":453, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_DF68F968E29D9A0A.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791076969764, "dur":161767, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_DF68F968E29D9A0A.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077131565, "dur":3828, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791077131557, "dur":3838, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CoreModule.dll_01F7DD7ACA490413.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077135402, "dur":189249, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.CoreModule.dll_01F7DD7ACA490413.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077324674, "dur":612, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791077324667, "dur":621, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_9B4621F584BF3DFA.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077325300, "dur":170872, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_9B4621F584BF3DFA.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077496225, "dur":364, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1784791077496195, "dur":397, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_84CE0877AE45C566.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077496616, "dur":165267, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_84CE0877AE45C566.mvfrm" }}
+,{ "pid":12345, "tid":1, "ts":1784791077662081, "dur":306, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt" }}
+,{ "pid":12345, "tid":1, "ts":1784791077662401, "dur":144, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.rsp2" }}
+,{ "pid":12345, "tid":1, "ts":1784791077662555, "dur":354, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp" }}
+,{ "pid":12345, "tid":1, "ts":1784791077662934, "dur":249, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.rsp" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663184, "dur":110, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663294, "dur":96, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663390, "dur":111, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663501, "dur":168, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663669, "dur":93, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663762, "dur":102, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1784791077663950, "dur":2045220, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791075920574, "dur":1613, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791075922199, "dur":2065, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.OpenHarmonyJSModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791075922190, "dur":2075, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.OpenHarmonyJSModule.dll_6E538F1CFB7B3965.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791075924271, "dur":176481, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.OpenHarmonyJSModule.dll_6E538F1CFB7B3965.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076100793, "dur":521, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076100785, "dur":531, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_11CE9BEEE00C24F1.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076101320, "dur":135, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791076101459, "dur":176589, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_11CE9BEEE00C24F1.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076278084, "dur":342, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076278075, "dur":353, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsModule.dll_EF49D3EAC4583F15.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076450060, "dur":75, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791076278437, "dur":171715, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsModule.dll_EF49D3EAC4583F15.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076450230, "dur":1725, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076450220, "dur":1738, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainPhysicsModule.dll_D0250BF43173E7A6.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076451975, "dur":148126, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainPhysicsModule.dll_D0250BF43173E7A6.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076600134, "dur":510, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076600126, "dur":520, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_8701A7CACE162221.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076600659, "dur":171743, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_8701A7CACE162221.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076772453, "dur":288, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076772445, "dur":297, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_B6829A594FB0815D.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076942120, "dur":82, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791076772754, "dur":169460, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_B6829A594FB0815D.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076942247, "dur":301, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791076942240, "dur":311, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.HotReloadModule.dll_606AFFE9E6090286.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791076942563, "dur":138936, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.HotReloadModule.dll_606AFFE9E6090286.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077081531, "dur":417, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.EmbeddedLinuxApiModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791077081522, "dur":428, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.EmbeddedLinuxApiModule.dll_25CD84F64E12B2F4.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077081965, "dur":167352, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.EmbeddedLinuxApiModule.dll_25CD84F64E12B2F4.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077249352, "dur":419, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791077249342, "dur":432, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClothModule.dll_098E02B0B524C5DA.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077249788, "dur":169635, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ClothModule.dll_098E02B0B524C5DA.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077419457, "dur":1473, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791077419448, "dur":1485, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIBuilderModule.dll_652572D7A3318B92.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077583846, "dur":63, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1784791077420948, "dur":162975, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.UIBuilderModule.dll_652572D7A3318B92.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077583956, "dur":314, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.HMISimulatorModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1784791077583948, "dur":324, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.HMISimulatorModule.dll_E27A70E3BC1FF5C9.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077584278, "dur":156508, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.HMISimulatorModule.dll_E27A70E3BC1FF5C9.mvfrm" }}
+,{ "pid":12345, "tid":2, "ts":1784791077740799, "dur":1968328, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1784791075920580, "dur":1618, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1784791075922237, "dur":1757, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791075922230, "dur":1766, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DeviceSimulatorModule.dll_9151A8D365086159.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791075924006, "dur":179929, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.DeviceSimulatorModule.dll_9151A8D365086159.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076103997, "dur":426, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076103987, "dur":439, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_12E95CE5EDDE6D08.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076104460, "dur":147411, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_12E95CE5EDDE6D08.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076251907, "dur":377, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076251898, "dur":388, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_EE889699F79E29A6.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076252322, "dur":151244, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_EE889699F79E29A6.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076403613, "dur":617, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076403605, "dur":628, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_920AC4771771039B.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076404245, "dur":178685, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_920AC4771771039B.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076582965, "dur":297, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076582956, "dur":308, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_93B72F345A5D9E42.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076583275, "dur":168377, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_93B72F345A5D9E42.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076751700, "dur":1188, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076751681, "dur":1209, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.Physics2DModule.dll_2BC831D4ABD2DE99.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076752900, "dur":163085, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.Physics2DModule.dll_2BC831D4ABD2DE99.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076916000, "dur":246, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791076915996, "dur":252, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_02F068F556E826D1.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791076916254, "dur":178789, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_02F068F556E826D1.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077095073, "dur":417, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791077095065, "dur":427, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DirectorModule.dll_55A30440D6143EF0.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077095505, "dur":174279, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.DirectorModule.dll_55A30440D6143EF0.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077269821, "dur":209, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791077269812, "dur":221, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_AA0C31C2592CB905.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077270048, "dur":143584, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_AA0C31C2592CB905.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077413644, "dur":291, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791077413641, "dur":296, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_2DAF60E4FF761089.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077413946, "dur":147647, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_2DAF60E4FF761089.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077561627, "dur":1184, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1784791077561618, "dur":1195, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneTemplateModule.dll_15707C268D9F0841.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077562828, "dur":154744, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.SceneTemplateModule.dll_15707C268D9F0841.mvfrm" }}
+,{ "pid":12345, "tid":3, "ts":1784791077717619, "dur":1991563, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1784791075920586, "dur":1659, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1784791075922251, "dur":1688, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791075922247, "dur":1693, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DiagnosticsModule.dll_87E836B7185F1567.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791075923973, "dur":198517, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.DiagnosticsModule.dll_87E836B7185F1567.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076122536, "dur":1094, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076122526, "dur":1106, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_148F709F61DCC150.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076123641, "dur":164692, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_148F709F61DCC150.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076288348, "dur":288, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076288344, "dur":294, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIModule.dll_EC0D0AEC58565FE8.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076288644, "dur":177814, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UIModule.dll_EC0D0AEC58565FE8.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076466490, "dur":453, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076466482, "dur":463, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainModule.dll_E7B7A3D88221F575.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076466957, "dur":133544, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainModule.dll_E7B7A3D88221F575.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076600531, "dur":552, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076600521, "dur":564, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_C2151E7EA1BCBCCA.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076601093, "dur":151946, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_C2151E7EA1BCBCCA.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076753072, "dur":884, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076753063, "dur":895, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_CFAA63211830ED19.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076753988, "dur":160823, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_CFAA63211830ED19.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076914853, "dur":1239, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791076914843, "dur":1251, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_DB05451CA1397AD7.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791076916106, "dur":185721, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_DB05451CA1397AD7.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077101873, "dur":369, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791077101862, "dur":382, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_7C9819D4AA1F618B.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077102260, "dur":144498, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_7C9819D4AA1F618B.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077246793, "dur":375, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791077246785, "dur":385, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterInputModule.dll_7835D006B8348E64.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077247186, "dur":165386, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterInputModule.dll_7835D006B8348E64.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077412603, "dur":1003, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791077412595, "dur":1013, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_F8995AF106ACBB9E.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077413651, "dur":168602, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_F8995AF106ACBB9E.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077582285, "dur":1050, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1784791077582277, "dur":1060, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.PresetsUIModule.dll_CC02FE9D32D16A63.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077583355, "dur":153204, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.PresetsUIModule.dll_CC02FE9D32D16A63.mvfrm" }}
+,{ "pid":12345, "tid":4, "ts":1784791077736573, "dur":1972512, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1784791075920592, "dur":1657, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1784791075922256, "dur":2499, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791075922251, "dur":2506, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_CFD949688F5EBC2D.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076104593, "dur":71, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1784791075924762, "dur":179915, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.dll_CFD949688F5EBC2D.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076104725, "dur":454, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076104716, "dur":464, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_15D7FF984086F9BB.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076105187, "dur":148300, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_15D7FF984086F9BB.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076253503, "dur":280, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076253499, "dur":285, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityTestProtocolModule.dll_E97216D7597165DF.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076253790, "dur":156611, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityTestProtocolModule.dll_E97216D7597165DF.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076410433, "dur":864, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076410425, "dur":875, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TilemapModule.dll_86B40B5999DED67E.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076411314, "dur":166748, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TilemapModule.dll_86B40B5999DED67E.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076578093, "dur":496, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076578086, "dur":506, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_7062437DA5B09C50.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076578605, "dur":169875, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_7062437DA5B09C50.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076748503, "dur":912, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076748496, "dur":921, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_CD712869AC63AC87.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076749424, "dur":149215, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_CD712869AC63AC87.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076898670, "dur":513, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791076898662, "dur":524, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputLegacyModule.dll_E82605D46B8E7CA3.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791076899198, "dur":187932, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.InputLegacyModule.dll_E82605D46B8E7CA3.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077087169, "dur":385, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791077087161, "dur":396, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DSPGraphModule.dll_5AF465AA48751011.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077087570, "dur":171358, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.DSPGraphModule.dll_5AF465AA48751011.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077258959, "dur":220, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791077258951, "dur":231, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_56E0EAB5D39CC6B2.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077259196, "dur":144341, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_56E0EAB5D39CC6B2.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077403570, "dur":753, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791077403562, "dur":764, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_F0996CBEFC0F5A3C.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077404337, "dur":155435, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_F0996CBEFC0F5A3C.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077559825, "dur":354, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.SceneViewModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1784791077559818, "dur":363, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneViewModule.dll_4F4CA8C3259BDF6C.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077560195, "dur":153922, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.SceneViewModule.dll_4F4CA8C3259BDF6C.mvfrm" }}
+,{ "pid":12345, "tid":5, "ts":1784791077714184, "dur":1994996, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1784791075920598, "dur":1660, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1784791075922300, "dur":2511, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.iOS.Extensions.Xcode.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791075922262, "dur":2551, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.iOS.Extensions.Xcode.dll_A2DE87710F2CB376.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791075924817, "dur":179869, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.iOS.Extensions.Xcode.dll_A2DE87710F2CB376.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076104706, "dur":112, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076104701, "dur":118, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_CD65FDC0503E0E8B.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076104829, "dur":151120, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_CD65FDC0503E0E8B.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076255979, "dur":286, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076255972, "dur":295, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_123EE3157AE9D8F1.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076256279, "dur":156402, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_123EE3157AE9D8F1.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076412712, "dur":197, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076412705, "dur":205, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_EB54908958F43CBF.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076412918, "dur":170096, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_EB54908958F43CBF.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076583038, "dur":392, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076583031, "dur":400, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_70421810893EFEBC.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076583439, "dur":168365, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_70421810893EFEBC.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076751820, "dur":234, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076751816, "dur":239, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PerformanceReportingModule.dll_8A73C63CD5736BD2.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076752065, "dur":159892, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.PerformanceReportingModule.dll_8A73C63CD5736BD2.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076911998, "dur":1462, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.InfinityModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791076911988, "dur":1476, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InfinityModule.dll_9511336C21BE681C.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791076913507, "dur":174610, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.InfinityModule.dll_9511336C21BE681C.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077088169, "dur":1387, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791077088159, "dur":1400, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.dll_027D9040EDD24912.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077089571, "dur":162194, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.dll_027D9040EDD24912.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077251799, "dur":578, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791077251791, "dur":589, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_A2A5A5B5DB07E6F6.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077252394, "dur":164754, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_A2A5A5B5DB07E6F6.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077417179, "dur":1910, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791077417171, "dur":1924, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_1CFD39223B9FCF24.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077419105, "dur":75, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1784791077419183, "dur":186806, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_1CFD39223B9FCF24.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077606023, "dur":1219, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.GraphViewModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1784791077606015, "dur":1230, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.GraphViewModule.dll_109CC5BB3079125E.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077607258, "dur":146716, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.GraphViewModule.dll_109CC5BB3079125E.mvfrm" }}
+,{ "pid":12345, "tid":6, "ts":1784791077753986, "dur":1955221, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1784791075920605, "dur":1662, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1784791075922302, "dur":2360, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791075922272, "dur":2391, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_719DF476834B32BE.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076101304, "dur":138, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1784791075924668, "dur":176786, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_719DF476834B32BE.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076101482, "dur":413, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076101475, "dur":422, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_C7AF2A209D9A029B.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076101909, "dur":158080, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_C7AF2A209D9A029B.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076260024, "dur":475, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076260015, "dur":487, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_E5F8DF000134BC49.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076260514, "dur":175192, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_E5F8DF000134BC49.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076435746, "dur":968, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076435735, "dur":982, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreFontEngineModule.dll_032D83CAC1438431.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076436732, "dur":171338, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreFontEngineModule.dll_032D83CAC1438431.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076608128, "dur":409, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076608112, "dur":428, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_A541BB4C6D870162.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076608554, "dur":139687, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_A541BB4C6D870162.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076748283, "dur":463, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076748275, "dur":474, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ProfilerModule.dll_87E93D776F6DC5FD.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076748762, "dur":146939, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ProfilerModule.dll_87E93D776F6DC5FD.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076895734, "dur":616, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791076895725, "dur":627, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_091B6D6651400B9A.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791076896367, "dur":156199, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_091B6D6651400B9A.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077052609, "dur":996, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791077052601, "dur":1007, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_C5936C104B002EEB.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077053622, "dur":189285, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_C5936C104B002EEB.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077242941, "dur":317, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791077242933, "dur":328, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_96FE6B44D4C36EDD.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077407672, "dur":66, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1784791077243273, "dur":164479, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_96FE6B44D4C36EDD.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077407786, "dur":309, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791077407779, "dur":318, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_4815E7BD8E152FDE.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077408125, "dur":156425, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_4815E7BD8E152FDE.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077564579, "dur":2291, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1784791077564571, "dur":2302, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.QuickSearchModule.dll_12F7B7C4713611C0.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077566888, "dur":156357, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.QuickSearchModule.dll_12F7B7C4713611C0.mvfrm" }}
+,{ "pid":12345, "tid":7, "ts":1784791077723266, "dur":1985806, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1784791075920611, "dur":1674, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1784791075922289, "dur":1317, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791075923607, "dur":196, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Tools/ScriptUpdater/ApiUpdater.MovedFromExtractor.exe" }}
+,{ "pid":12345, "tid":8, "ts":1784791075922285, "dur":1518, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_7846B8A35B7F827C.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791075923964, "dur":198550, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_7846B8A35B7F827C.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076122541, "dur":457, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076122533, "dur":467, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_02701A1B5BDE366A.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076123013, "dur":168230, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_02701A1B5BDE366A.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076291271, "dur":2623, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076291262, "dur":2635, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIElementsModule.dll_1DABA66A3DE3E86F.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076293911, "dur":209513, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.UIElementsModule.dll_1DABA66A3DE3E86F.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076503444, "dur":318, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076503440, "dur":324, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_196D45023AB7AC78.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076503772, "dur":155099, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_196D45023AB7AC78.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076658904, "dur":3724, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076658897, "dur":3734, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PropertiesModule.dll_F2CEAB4EBDEB9327.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076662648, "dur":163526, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.PropertiesModule.dll_F2CEAB4EBDEB9327.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076826201, "dur":324, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076826193, "dur":335, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.JSONSerializeModule.dll_A82D70F98D509068.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076826540, "dur":169144, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.JSONSerializeModule.dll_A82D70F98D509068.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076995730, "dur":325, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791076995722, "dur":336, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_88D5B5CC97BE4256.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791076996070, "dur":138629, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_88D5B5CC97BE4256.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077134730, "dur":644, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077134721, "dur":656, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ContentLoadModule.dll_EFF743F6A21F6E9F.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077324449, "dur":65, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1784791077135392, "dur":189136, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.ContentLoadModule.dll_EFF743F6A21F6E9F.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077324560, "dur":1005, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077324552, "dur":1015, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_DF2241E40AD5E704.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077325574, "dur":158733, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_DF2241E40AD5E704.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077484322, "dur":1237, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077484318, "dur":1243, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_CCB63EE93DC97E84.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077485571, "dur":156893, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_CCB63EE93DC97E84.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077642496, "dur":923, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077642489, "dur":932, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.EditorToolbarModule.dll_F1D10B688EB25E09.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077643434, "dur":135904, "ph":"X", "name": "MovedFromExtractor",  "args": { "detail":"Library/Bee/artifacts/mvdfrm/UnityEditor.EditorToolbarModule.dll_F1D10B688EB25E09.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077779350, "dur":240, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"MovedFromExtractorCombine Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077779595, "dur":70239, "ph":"X", "name": "MovedFromExtractorCombine",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll.mvfrm" }}
+,{ "pid":12345, "tid":8, "ts":1784791077849919, "dur":847, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077850767, "dur":254, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077851022, "dur":218, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077851241, "dur":474, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077851716, "dur":101, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077851818, "dur":160, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077851979, "dur":121, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077852101, "dur":849, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077853129, "dur":104, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077853233, "dur":189, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077853423, "dur":71, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077853495, "dur":1131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077854803, "dur":122, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077855232, "dur":148, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077855382, "dur":195, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077855578, "dur":853, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077856612, "dur":135, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077856920, "dur":148, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077857069, "dur":172, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077857242, "dur":673, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858010, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858062, "dur":128, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858329, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858381, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858434, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858498, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858598, "dur":137, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858736, "dur":54, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858791, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858842, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077858893, "dur":188, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077859082, "dur":840, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077860151, "dur":112, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077860485, "dur":60, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077860589, "dur":165, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077860754, "dur":216, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077860971, "dur":1415, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077862571, "dur":131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077862790, "dur":251, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077863042, "dur":418, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077863461, "dur":148, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077863610, "dur":75, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077863686, "dur":1088, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077864775, "dur":201, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077864977, "dur":1383, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077866535, "dur":115, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077866738, "dur":157, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077866896, "dur":180, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077867077, "dur":865, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077868113, "dur":188, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077868592, "dur":156, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077868749, "dur":921, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077869882, "dur":225, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077870108, "dur":2649, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/NetStandard/ref/2.1.0/netstandard.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077872760, "dur":579, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077873340, "dur":68, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll" }}
+,{ "pid":12345, "tid":8, "ts":1784791077849844, "dur":23595, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Csc Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)" }}
+,{ "pid":12345, "tid":8, "ts":1784791077873487, "dur":1833575, "ph":"X", "name": "Csc",  "args": { "detail":"Library/Bee/artifacts/200b0aE.dag/Assembly-CSharp.dll (+2 others)" }}
+,{ "pid":12345, "tid":0, "ts":1784791079711575, "dur":800, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
+{ "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 35942, "tid": 1, "ts": 1784791075703907, "dur": 192546, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075704598, "dur": 86359, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075882341, "dur": 3297, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075885639, "dur": 10812, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075886122, "dur": 9962, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075900863, "dur": 871, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1784791075900618, "dur": 1250, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079758048, "dur": 3307, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend2.traceevents"} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079763136, "dur": 15, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "buildprogram0.traceevents"} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079763259, "dur": 7, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend1.traceevents"} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079761460, "dur": 1671, "ph": "X", "name": "backend2.traceevents", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079763182, "dur": 76, "ph": "X", "name": "buildprogram0.traceevents", "args": {} },
+{ "pid": 91656, "tid": 14, "ts": 1784791079753476, "dur": 10655, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{}
+
+]
+}

@@ -1,0 +1,104 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code files
+*.cs text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.java text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unity specific files
+*.unity text eol=lf
+*.prefab text eol=lf
+*.meta text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.physicsMaterial2D text eol=lf
+*.preset text eol=lf
+*.guiskin text eol=lf
+*.landscapemode text eol=lf
+*.buildplayer text eol=lf
+*.playable text eol=lf
+*.signal text eol=lf
+*.shader text eol=lf
+*.compute text eol=lf
+*.template text eol=lf
+*.raydata text eol=lf
+*.inputactions text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.webp binary
+*.svg binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.mkv binary
+*.webm binary
+*.zip binary
+*.rar binary
+*.7z binary
+*.tar binary
+*.gz binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.exe binary
+*.bin binary
+*.pdb binary
+*.mdb binary
+*.obj binary
+*.o binary
+*.a binary
+*.lib binary
+*.bundle binary
+*.framework binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.eot binary
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+*.cubemap binary
+*.assetbundle binary
+*.unitypackage binary
+
+# Special files
+*.sln text eol=crlf
+*.csproj text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.rsp text eol=lf
